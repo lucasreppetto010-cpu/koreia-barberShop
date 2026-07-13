@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Koreia Barber Shop - Tradição e Estilo em Cortes Masculinos">
+    <title>Koreia Barber Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+
+    <!-- Header/Navbar -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <img src="./img/logo.jpg" alt="Koreia Barber Shop Logo" class="logo-img">
+                    <div class="logo-text">
+                        <h2>Koreia</h2>
+                        <span>BARBER SHOP</span>
+                    </div>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#services" class="nav-link">Serviços</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <img src="./img/header.jpg" alt="Ambiente Koreia Barber Shop" class="hero-bg-image">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Koreia Barber Shop</h1>
+            <p class="hero-subtitle">Tradição com Estilo Moderno</p>
+            <p class="hero-description">Experiência premium em cortes masculinos, barba e cuidados pessoais</p>
+            <a href="#contact" class="btn btn-primary">Fale Conosco</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre Nós</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- TEXTO NO TOPO -->
+            <div class="about-intro">
+                <h3>Excelência em Cortes Masculinos</h3>
+                <p>Localizada no coração de Sant'Ana do Livramento, a <strong>Koreia Barber Shop</strong> se destaca
+                    pela expertise em cortes modernos, com especialização em <strong>FreeStyle</strong> e
+                    <strong>Coloração Profissional</strong>.
+                </p>
+                <p>Nossa equipe de barbeiros qualificados transforma cada atendimento em uma experiência única,
+                    combinando técnica, estilo e atendimento personalizado.</p>
+            </div>
+
+            <!-- BARBEIROS LADO A LADO -->
+            <div class="barbers-grid">
+                <!-- Barbeiro 1 -->
+                <div class="barber-card">
+                    <div class="barber-image">
+                        <img src="./img/barbeiro3.jpg" alt="Barbeiro Koreia Barber Shop">
+                        <div class="barber-overlay">
+                            <i class="fas fa-cut"></i>
+                        </div>
+                    </div>
+                    <div class="barber-info">
+                        <h4>Especialista em FreeStyle</h4>
+                        <p class="barber-specialty">Cortes Modernos & Criativos</p>
+                        <div class="barber-skills">
+                            <span><i class="fas fa-check"></i> Coloração</span>
+                            <span><i class="fas fa-check"></i> Degradê</span>
+                            <span><i class="fas fa-check"></i> FreeStyle</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Barbeiro 2 -->
+                <div class="barber-card">
+                    <div class="barber-image">
+                        <img src="./img/barbeiro4.jpg" alt="Barbeiro Koreia Barber Shop">
+                        <div class="barber-overlay">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                    </div>
+                    <div class="barber-info">
+                        <h4>Especialista em Coloração</h4>
+                        <p class="barber-specialty">Tintura & Efeitos Profissionais</p>
+                        <div class="barber-skills">
+                            <span><i class="fas fa-check"></i> Degradê</span>
+                            <span><i class="fas fa-check"></i> Luzes</span>
+                            <span><i class="fas fa-check"></i> FreeStyle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DIFERENCIAIS -->
+            <div class="about-features">
+                <div class="feature-box">
+                    <i class="fas fa-trophy"></i>
+                    <h5>Profissionais Experientes</h5>
+                    <p>Equipe qualificada e apaixonada</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-star"></i>
+                    <h5>Produtos Premium</h5>
+                    <p>Apenas o melhor para você</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-gem"></i>
+                    <h5>Ambiente Exclusivo</h5>
+                    <p>Conforto e estilo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos Serviços</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Qualidade e excelência em cada atendimento</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Corte de Cabelo</h3>
+                    <p>Cortes modernos e clássicos, adaptados ao seu estilo e personalidade.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-scissors"></i>
+                    </div>
+                    <h3>Barba & Bigode</h3>
+                    <p>Modelagem, aparação e tratamento completo para sua barba.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Tratamentos</h3>
+                    <p>Hidratação, limpeza de pele e cuidados especiais masculinos.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Combo Premium</h3>
+                    <p>Pacote completo: corte, barba e tratamentos em uma única sessão.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Coloração</h3>
+                    <p>Tintura e coloração profissional para cabelo e barba.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Infantil</h3>
+                    <p>Cortes especiais para crianças em ambiente confortável.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Portfólio</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Confira alguns dos nossos trabalhos</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="./img/corte1.jpg" alt="Corte 1">
+                    <div class="portfolio-overlay">
+                        <h4>FreeStyle</h4>
+                        <p>Estilo Moderno</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte17.jpg" alt="Corte 2">
+                    <div class="portfolio-overlay">
+                        <h4>Coloração</h4>
+                        <p>Precisão Profissional</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte2.jpg" alt="Corte 3">
+                    <div class="portfolio-overlay">
+                        <h4>Mid Fade</h4>
+                        <p>Corte Moderno</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte3.jpg" alt="Corte 4">
+                    <div class="portfolio-overlay">
+                        <h4>FreeStyle</h4>
+                        <p>Tendência Atual</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte4.jpg" alt="Corte 5">
+                    <div class="portfolio-overlay">
+                        <h4>Low Fade</h4>
+                        <p>Coloração Profissional</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte5.jpg" alt="Corte 6">
+                    <div class="portfolio-overlay">
+                        <h4>Low Fade</h4>
+                        <p>Corte Moderno</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte6.jpg" alt="Corte 7">
+                    <div class="portfolio-overlay">
+                        <h4>Corte em V</h4>
+                        <p>Estilo Moderno</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte7.jpg" alt="Corte 8">
+                    <div class="portfolio-overlay">
+                        <h4>Buzz Cut</h4>
+                        <p>Estilo Clássico</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte8.jpg" alt="Corte 9">
+                    <div class="portfolio-overlay">
+                        <h4>FreeStyle</h4>
+                        <p>Alta Precisão</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte9.jpg" alt="Corte 10">
+                    <div class="portfolio-overlay">
+                        <h4>Corte Americano</h4>
+                        <p>Fade Moderno</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte10.jpg" alt="Corte 11">
+                    <div class="portfolio-overlay">
+                        <h4>Fade Americano</h4>
+                        <p>Alta Precisão</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="./img/corte11.jpg" alt="Corte 12">
+                    <div class="portfolio-overlay">
+                        <h4>Mid Fade</h4>
+                        <p>Corte Moderno</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Fale Conosco</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Entre em contato e agende seu horário</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <!-- ESQUERDA - CARDS -->
+                <div class="contact-left">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>📍 Saldanha da Gama 109 - Centro<br>Sant'Ana do Livramento - RS</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(55) 9256-2626</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário</h4>
+                            <p>Segunda - Sábado: 9:30h às 20:30h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DIREITA - MAPA -->
+                <div class="contact-right">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3424.1453815847676!2d-55.536034324708986!3d-30.882593770649493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a9ffaadb8d68fd%3A0x52f7b0feb7e82c6c!2sAv.%20Alm.%20Saldanha%20da%20Gama%2C%20109%20-%20Divisa%2C%20Sant&#39;Ana%20do%20Livramento%20-%20RS%2C%2097572-150!5e0!3m2!1spt-BR!2sbr!4v1783957705669!5m2!1spt-BR!2sbr"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Koreia <span>Barber Shop</span></h3>
+                    <p>Tradição e estilo em cada corte</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; Lucas Reppetto. Web designer.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/555592562626?text=Olá!%20Gostaria%20de%20agendar%20um%20horário"
+        class="float-btn whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="https://www.instagram.com/koreia_barber_shop?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+        class="float-btn instagram-btn" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
