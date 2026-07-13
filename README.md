@@ -30,11 +30,11 @@ O projeto foi construído com foco em:
 ## 🖼️ Demonstração
 
 ### 💻 Desktop
-![Desktop View](./prints/desktop.png)
+![Desktop View](./img/Readme1.jpg)
 
 ### 📱 Mobile
 <div align="center">
-  <img src="./prints/mobile.png" alt="Mobile View" width="300"/>
+  <img src="./img/Readme2.jpg" alt="Mobile View" width="300"/>
 </div>
 
 ---
@@ -85,6 +85,4 @@ O projeto foi construído com foco em:
 - VS Code - Desenvolvimento
 - DevTools - Debug e testes
 
----
 
-## 📁 Estrutura do Projeto
